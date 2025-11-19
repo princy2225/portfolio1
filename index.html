@@ -82,19 +82,19 @@ body {
     <div class="row w-100 align-items-center">
 
       <div class="col-lg-6" data-aos="fade-right">
-        <h1 class="display-4 fw-bold text-white mt-5">Princy Gohel</h1>
+        <!-- display 1 to 6 they give large font size 1 is bigger 6 is smaller -->
+        <h1 class="display-5 fw-bold text-white mt-5">Princy Gohel</h1>
         <h2 class="h3 text-white mb-3">
             I'm a <span class="text-primary">Coder</span> |
             <span class="text-primary">Traveller</span> |
             <span class="text-primary">Designer</span>
         </h2>
 
-        <p class="text-muted mb-4">
-            Passionate about creating beautiful and functional web experiences.
-        </p>
+        <p class="text-muted mb-4">Passionate about creating beautiful and functional web experiences.</p>
 
         <div class="d-flex gap-3 align-items-center flex-wrap">
             <a href="Princy-cv.pdf" class="btn btn-primary btn-lg">
+              <!-- me= margin end -->
                 <i class="bi bi-download me-2"></i>Download CV
             </a>
 
@@ -107,7 +107,7 @@ body {
       </div>
 
       <div class="col-lg-6 text-center mt-4 mt-lg-0" data-aos="fade-left">
-        <img src="image/mine-image.jpg" class="rounded-circle img-fluid shadow" style="max-width: 350px;">
+        <img src="image/mine-image.jpg" alt="my-image" class="rounded-circle img-fluid shadow" style="max-width: 350px;">
       </div>
 
     </div>
@@ -146,7 +146,7 @@ body {
             <div class="col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm ">
                     <div class="card-body text-center">
-                        <i class="bi bi-type-h5 text-primary fs-2"></i>
+                        <i class="bi bi-filetype-html text-primary fs-2"></i>
                         <h5 class="card-title mt-3 mb-3 text-dark fw-bold text-lowercase fs-4">HTML5</h5>
                         <p class="card-text text-muted">Modern semantic tags, audio video support.</p>
                     </div>
@@ -156,7 +156,7 @@ body {
             <div class="col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                     <div class="card-body text-center">
-                        <i class="bi bi-css text-primary fs-2"></i>
+                        <i class="bi bi-filetype-css text-primary fs-2"></i>
                         <h5 class="card-title mt-3 mb-3 text-dark fw-bold text-lowercase fs-4">CSS</h5>
                         <p class="card-text text-muted">Styling, layout, colors and animations.</p>
                     </div>
@@ -313,7 +313,7 @@ body {
             <div class="col-md-6"><input class="form-control" name="phone" type="tel" placeholder="Phone Number" required></div>
             <div class="col-md-6"><input class="form-control" name="subject" type="text" placeholder="Subject" required></div>
             <div class="col-12"><textarea class="form-control" name="message" rows="5" placeholder="Your Message"></textarea></div>
-            <div class="col-md-12"><button name="send" class="btn btn-primary w-100 btn-lg">Send Message</button></div>
+            <div class="col-md-12"><input type="submit" name="send" class="btn btn-primary w-100 btn-lg" value="Send Message"></div>
           </div>
         </form>
       </div>
